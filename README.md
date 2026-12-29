@@ -13,7 +13,7 @@ my testing work and have tested AI features hands-on — from **prompt injection
 **LLM-as-judge** evaluation.
 
 🔗 **[Portfolio](https://susmita-webdev.github.io)** ·
-💼 **[LinkedIn](https://linkedin.com/in/susmita-dey-sarkar)** ·
+💼 **[LinkedIn](https://www.linkedin.com/in/susmita-dey-sarkar-65336a338/)** ·
 ✉️ **sarkar.webdev@gmail.com**
 
 ---
