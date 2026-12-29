@@ -43,7 +43,7 @@ my testing work and have tested AI features hands-on — from **prompt injection
 
 ---
 
-### 📈 Impact at W3 Alt Media (Aug 2022 – Feb 2026)
+### 📈 Impact at W3 Alt Media Pvt Ltd (Aug 2022 – Feb 2026)
 
 - One of **two QA engineers**, owning testing for assigned modules and releases across
   client e-commerce sites, an LMS, and company web products (React / Node.js).
